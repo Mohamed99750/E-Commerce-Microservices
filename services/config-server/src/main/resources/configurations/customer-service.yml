@@ -1,0 +1,11 @@
+spring:
+  data:
+    mongodb:
+      username: orabi
+      password: orabi
+      host: localhost
+      authentication-database: admin
+      port: 27017
+      database: customer
+server:
+  port: 8090
